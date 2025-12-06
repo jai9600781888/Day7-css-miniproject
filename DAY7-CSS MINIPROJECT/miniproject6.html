@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 30px;
+            background: linear-gradient(90deg, #ff9a9e, #fad0c4);
+        }
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: #333;
+        }
+        .nav-links {
+            list-style: none;
+            display: flex;
+            gap: 20px;
+            margin: 0;
+            padding: 0;
+        }
+        .nav-links li a {
+            text-decoration: none;
+            color: #333;           
+            transition: color 0.3s ease;
+        }
+        .nav-links li a:hover {
+            color: #ff7700;
+                  }
+    </style>
+</head>
+
+<body>
+    <!-- Mini Project 6 : Flexbox Navigation Bar  
+Project Name: flex-navbar  
+Description: Build a navigation bar using Flexbox layout.  
+Features:  
+ Use display: flex to arrange menu items horizontally.  
+ Add justify-content: space-between for logo and links.  
+ Use hover effect to change link colors.  
+ Background with solid color or light gradient.  -->
+
+    <nav class="navbar">
+        <div class="logo">Vetri Tech</div>
+        <ul class="nav-links">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Services</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+    </nav>
+
+</body>
+
+</html>

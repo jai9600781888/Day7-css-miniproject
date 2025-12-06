@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        
+        .form-container {
+            display: flex;
+            gap: 30px;            
+            justify-content: center;
+            flex-wrap: wrap;           
+        }
+        .form-card {
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            width: 280px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            text-align: center;
+        }
+        .form-card h2 {
+            margin-bottom: 20px;
+            color: #333;
+        }
+        .form-card input {
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+            border: 1px solid #ddd;
+            border-radius: 6px;
+        }
+        button {
+            background-color: #ff7700;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 6px;
+            cursor: pointer;
+            transition: background-color 0.3s ease, transform 0.2s ease;
+        }
+        button:hover {
+            background-color: #ff9900;
+            transform: scale(1.05);
+        }
+       
+        .highlight {
+            background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+            color: white;
+        }
+        .highlight input {
+            border: none;
+        }
+        .highlight h2 {
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Mini Project 7 : Login + Sign Up Form Side-by-Side  
+Project Name: flex-forms  
+Description: Design two forms (Login and Signup) side by side using Flexbox.  
+Features:  
+ Use display: flex and gap between forms.  
+ Style each form with padding, background color, and border-radius.  
+ Add buttons with hover effects.  
+ Use box-shadow to elevate the forms.  -->
+    <div class="form-container">
+        <!-- Login Form -->
+        <form class="form-card">
+            <h2>Login</h2>
+            <input type="text" placeholder="Username" required>
+            <input type="password" placeholder="Password" required>
+            <button type="submit">Login</button>
+        </form>
+
+        <!-- Signup Form -->
+        <form class="form-card highlight">
+            <h2>Sign Up</h2>
+            <input type="text" placeholder="Full Name" required>
+            <input type="email" placeholder="Email" required>
+            <input type="password" placeholder="Password" required>
+            <button type="submit">Sign Up</button>
+        </form>
+    </div>
+</body>
+
+</body>
+
+</html>

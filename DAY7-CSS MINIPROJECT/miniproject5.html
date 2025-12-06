@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        
+        .pricing-container {
+            display: flex;
+            gap: 20px;           
+            justify-content: center;           
+            flex-wrap: wrap;           
+        }
+        .pricing-card {
+            background: rgba(22, 166, 233, 0.463);
+            border-radius: 10px;
+            padding: 20px;
+            width: 250px;
+            text-align: center;        
+        }
+
+        pricing-card h2 {
+            margin-bottom: 10px;
+            color: #333;
+        }
+
+        .pricing-card p {
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+            color: #555;
+        }
+
+        .pricing-card ul {
+            list-style: none;
+            padding: 0;
+            margin: 0 0 20px;
+        }
+
+        .pricing-card ul li {
+            margin: 8px 0;
+        }
+        button {
+            background-color: #ff7700;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 6px;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }       
+        .highlight {
+            background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+            color: white;
+        }
+
+        .highlight h2,
+        .highlight p,
+        .highlight ul li {
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Mini Project 5 : Flexbox Pricing Table  
+Project Name: flexbox-pricing  
+Description: Create a pricing table with 3 different pricing cards side by side.  
+Features:  
+ Use display: flex to align pricing cards in a row.  
+ Apply gap between cards.  
+ Center-align text inside each card.  
+ Highlight one card with a gradient background.  -->
+
+    <div class="pricing-container">
+        <div class="pricing-card">
+            <h2>Basic</h2>
+            <p>$9/month</p>
+            <ul>
+                <li>5 Projects</li>
+                <li>Basic Support</li>
+                <li>Community Access</li>
+            </ul>
+            <button>Choose Plan</button>
+        </div>
+        <div class="pricing-card highlight">
+            <h2>Pro</h2>
+            <p>$29/month</p>
+            <ul>
+                <li>Unlimited Projects</li>
+                <li>Priority Support</li>
+                <li>Advanced Features</li>
+            </ul>
+            <button>Choose Plan</button>
+        </div>
+
+        <div class="pricing-card">
+            <h2>Enterprise</h2>
+            <p>$99/month</p>
+            <ul>
+                <li>Custom Solutions</li>
+                <li>Dedicated Manager</li>
+                <li>24/7 Support</li>
+            </ul>
+            <button>Choose Plan</button>
+        </div>
+    </div>
+
+
+</body>
+
+</html>
